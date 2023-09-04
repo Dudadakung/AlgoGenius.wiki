@@ -1,5 +1,4 @@
-## Commit message 작성 규칙
----
+# Commit message 작성 규칙
 * Commit message를 작성시에 아래의 형태를 기본으로 한다.
 ```
 {타입} : {내용} (#이슈 번호)
@@ -17,10 +16,10 @@ ex) :memo: [Docs] : Note 작성 (#1)
 ```
 * 이슈 번호 : commit과 관련된 이슈 번호를 이용하며 관련 이슈가 없을 경우에 생략 가능하다.
 
-## Branch 이용 규칙
+# Branch 이용 규칙
 ---
 branch는 모두 각자의 이름 branch에서 진행한다
-## Issue 이용 규칙
+# Issue 이용 규칙
 ---
 * 공통 문제는 `문제 풀이 이슈` 템플릿에 추가한다.
 * 개인 문제는
